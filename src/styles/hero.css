@@ -1,0 +1,17 @@
+.hero { background: linear-gradient(135deg, #0b2a55 0%, #12468a 100%); color: #fff; padding: clamp(3rem, 7vw, 5.5rem) 0; }
+.hero__grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 3.5rem; align-items: center; }
+.hero__tag { display: inline-block; margin: 0 0 1rem; padding-left: .9rem; border-left: 4px solid var(--yellow); font-weight: 700; color: #cfe6fb; }
+.hero h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); font-weight: 800; color: #fff; animation: rise .7s ease both; }
+.hero__lead { font-size: 1.18rem; color: #d6e6fa; animation: rise .7s .12s ease both; }
+.hero__actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.8rem; animation: rise .7s .24s ease both; }
+.hero__panel { background: #fff; color: var(--ink); border-radius: var(--radius); padding: 1.8rem; box-shadow: 0 20px 48px rgba(0,0,0,.28); border-top: 5px solid var(--yellow); animation: rise .7s .2s ease both; }
+.hero__panel h2 { font-size: 1.3rem; margin-bottom: 1.2rem; }
+.chain { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+.chain li { display: flex; gap: 1rem; position: relative; padding-bottom: 1.2rem; }
+.chain li:not(:last-child)::before { content: ''; position: absolute; left: 21px; top: 44px; bottom: 2px; width: 2px; background: #c8dcef; }
+.chain li:last-child { padding-bottom: 0; }
+.chain__icon { flex: none; width: 44px; height: 44px; border-radius: 10px; background: var(--sky-soft); color: var(--blue); display: grid; place-items: center; z-index: 1; }
+.chain h3 { font-size: 1.05rem; margin: 0 0 .1em; }
+.chain p { margin: 0; font-size: .95rem; color: var(--muted); }
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@media (max-width: 860px) { .hero__grid { grid-template-columns: 1fr; gap: 2.5rem; } }

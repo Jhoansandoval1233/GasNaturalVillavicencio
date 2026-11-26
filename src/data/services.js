@@ -1,0 +1,18 @@
+export const services = [
+  { id: 'redes', icon: 'Network', title: 'Construcción de redes de gas natural',
+    description: 'Construcción de redes destinadas al suministro de gas natural para proyectos residenciales, comerciales e industriales.' },
+  { id: 'instalaciones', icon: 'Home', title: 'Instalaciones residenciales y comerciales',
+    description: 'Instalaciones de redes internas para viviendas, locales y establecimientos comerciales, de acuerdo con las características del proyecto.' },
+  { id: 'gasodomesticos', icon: 'Flame', title: 'Conexión de gasodomésticos',
+    description: 'Conexión de diferentes tipos de gasodomésticos, de acuerdo con las condiciones técnicas de la instalación.' },
+  { id: 'fugas', icon: 'ShieldAlert', title: 'Reparación de fugas',
+    description: 'Atención de solicitudes relacionadas con fugas y fallas en instalaciones de gas natural, priorizando las condiciones de seguridad.' },
+  { id: 'revisiones', icon: 'ClipboardCheck', title: 'Revisiones periódicas',
+    description: 'Servicios relacionados con la revisión de instalaciones de gas natural para verificar sus condiciones y atender los requerimientos correspondientes.' },
+  { id: 'mantenimiento', icon: 'Wrench', title: 'Mantenimiento de instalaciones',
+    description: 'Atención de solicitudes de mantenimiento relacionadas con las instalaciones y redes de gas natural.' },
+  { id: 'reparaciones', icon: 'Hammer', title: 'Reparaciones',
+    description: 'Soluciones a problemas y fallas en instalaciones de gas natural, según el diagnóstico y alcance del trabajo.' },
+  { id: 'certificaciones', icon: 'BadgeCheck', title: 'Certificaciones',
+    description: 'Información y coordinación de procesos de certificación realizados por GSS Natural Villavicencio.' },
+]
